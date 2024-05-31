@@ -1,0 +1,1 @@
+All WordPress websites require regular maintenance including updating the core files, updating plugins and updating themes. 
